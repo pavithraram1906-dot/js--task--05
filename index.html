@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Student Dashboard</title>
+  <link rel="stylesheet" href="index.css">
+  <script src="index.js"></script>
+</head>
+<center>
+<body>
+
+  <h1>Student Dashboard</h1>
+
+  <h2>Profile</h2><br>
+  <input id="name" placeholder="Name"><br>
+  <input id="birthYear" placeholder="Birth Year"><br>
+  <input id="city" placeholder="City"><br>
+  <button onclick="saveProfile()">Save</button>
+  <h7 id="profileResult"></h7>
+
+  <h2>Age Checker</h2><br>
+  <h7 id="ageResult"></h7><br>
+  <h2>Greeting</h2><br>
+  <h7 id="greeting"></h7>
+
+  <h2>Calculator</h2><br>
+  <input style="width: 200px;height: 50px;" id="num1" placeholder="Number 1">
+  <input  style="width: 200px;height: 50px;" id="num2" placeholder="Number 2"><br>
+  <button style="width: 50px;" onclick="calculate('+')">+</button>
+  <button style="width: 50px;" onclick="calculate('-')">-</button>
+  <button style="width: 50px;" onclick="calculate('*')"></button>
+  <button style="width: 50px;" onclick="calculate('/')">/</button>
+  <h7 id="calcResult"></h7>
+  <h2>Motivational Quote</h2><br>
+  <button onclick="showQuote()">Show Quote</button>
+  <h7 id="quote"></h7>
+
+  <h2>JSON Info</h2>
+  <pre id="jsonOutput"></pre>
+
+</body>
+</center>
+</html>
